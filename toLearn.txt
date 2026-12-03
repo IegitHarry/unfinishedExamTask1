@@ -1,0 +1,2 @@
+- Sortowanie
+- Pętla do klasy dziedziczącej
